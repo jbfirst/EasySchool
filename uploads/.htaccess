@@ -1,0 +1,5 @@
+RewriteEngine on
+<Files ~ "(php\.ini|\.htaccess|\.php.?|\.pl|\.cgi|\.jsp|\.asp|\.js)$">
+order deny,allow
+deny from all
+</Files>
